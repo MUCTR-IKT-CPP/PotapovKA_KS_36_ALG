@@ -46,7 +46,7 @@ public:
     bool empty() const { return sz == 0; }
     size_t size() const { return sz; }
 
-    // Добавление в начало
+    // Добавление в начало списка
     void push_front(const T& val) {
         Node* node = new Node(val);
         if (empty()) {
@@ -59,7 +59,7 @@ public:
         ++sz;
     }
 
-    // Добавление в конец
+    // Добавление в конец списка
     void push_back(const T& val) {
         Node* node = new Node(val);
         if (empty()) {
